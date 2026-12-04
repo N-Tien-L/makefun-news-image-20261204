@@ -7,7 +7,7 @@
 Entry for the [make.fun — Sum up 4 December's world news in one image](https://make.fun/bounty/news-image-20261204) bounty.
 
 ## Summary
-A 1024×1024 editorial front-page infographic summarizing six major verified world news events of **4 December 2026** across six regions (Europe, Middle East, South Asia, UN/Climate, USA/Tech, and Southeast Asia).
+A 1024×1024 broadsheet for **Friday 4 December 2026**: a drawn world map (Natural Earth outlines) with on-map labels, a lead banner (Russia's third straight day of daylight strikes on Kyiv), a 12-story grid colour-coded by continent, and an "also today" ticker. It covers 22 stories across all six continents, with unverified claims attributed to their source.
 
 ## Run Locally
 ```sh
